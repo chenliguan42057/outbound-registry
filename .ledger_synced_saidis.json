@@ -778,5 +778,21 @@
     "typeText": "⬇ 入库",
     "colorKey": "in",
     "at": "2026-11-29T09:53:03Z"
+  },
+  "mx1o2tc5ddxzl": {
+    "fp": "d9dc682e01111a65",
+    "sheet": "赛迪斯",
+    "row": 114,
+    "rows": 1,
+    "items": [
+      {
+        "name": "面膜 5片装",
+        "qty": 40,
+        "stock": 245
+      }
+    ],
+    "typeText": "⬇ 入库",
+    "colorKey": "in",
+    "at": "2026-11-29T09:59:05Z"
   }
 }
