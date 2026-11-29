@@ -1,0 +1,1 @@
+{"type":"recognize-confirm","warehouse":"shenzhen","kind":"out","stage":"confirmed","confirmedAt":"","_ts":1795945911011,"order":{"id":"mx1nf843t6ti6","type":"out","time":"2026-11-29T17:40","picker":"JY202611270003","applicant":"云全新","dept":"云全新","purpose":"客户销售","entity":"深圳细胞法人","note":"自动识别","items":[{"name":"精华液 20支装","qty":2},{"name":"小鹿牛皮纸袋 小","qty":1}]}}
