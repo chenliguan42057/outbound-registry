@@ -393,5 +393,26 @@
     "typeText": "出库",
     "colorKey": "cycle",
     "at": "2026-11-29T10:00:39Z"
+  },
+  "mx1o7a6hnqfy8": {
+    "fp": "7dbfdb8fbdbffa21",
+    "sheet": "深圳细胞",
+    "row": 48,
+    "rows": 2,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 1,
+        "stock": 235
+      },
+      {
+        "name": "小鹿牛皮纸袋 小",
+        "qty": 1,
+        "stock": 310
+      }
+    ],
+    "typeText": "出库",
+    "colorKey": "cycle",
+    "at": "2026-11-29T10:02:35Z"
   }
 }
