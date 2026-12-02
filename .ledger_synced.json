@@ -494,7 +494,7 @@
     "revoked": true
   },
   "mx5kgvl9ibeen": {
-    "fp": "cc44d4f522780f3f",
+    "fp": "3d871cf496a1c05b",
     "sheet": "深圳细胞",
     "row": 61,
     "rows": 1,
@@ -502,11 +502,11 @@
       {
         "name": "精华液 20支装",
         "qty": 8,
-        "stock": 227
+        "stock": 235
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-02T03:29:09Z"
+    "at": "2026-12-02T03:29:25Z"
   }
 }
