@@ -794,5 +794,26 @@
     "typeText": "⬇ 入库",
     "colorKey": "in",
     "at": "2026-11-29T12:35:55Z"
+  },
+  "mx5hatn6bn312": {
+    "fp": "e8cb2599b2e869dc",
+    "sheet": "赛迪斯",
+    "row": 115,
+    "rows": 2,
+    "items": [
+      {
+        "name": "精华液-30支装（员工版）",
+        "qty": 2,
+        "stock": 168
+      },
+      {
+        "name": "小鹿牛皮纸袋 小",
+        "qty": 1,
+        "stock": 236
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-02T02:00:29Z"
   }
 }
