@@ -510,7 +510,7 @@
     "at": "2026-12-02T03:29:25Z"
   },
   "mx5oaen3ttoyi": {
-    "fp": "18e0dce385485d18",
+    "fp": "3ba58cd2a235df8d",
     "sheet": "深圳细胞",
     "row": 62,
     "rows": 7,
@@ -523,36 +523,36 @@
       {
         "name": "精华液 5支装",
         "qty": 12,
-        "stock": 333
+        "stock": 345
       },
       {
         "name": "面膜 1片装",
         "qty": 12,
-        "stock": 667
+        "stock": 679
       },
       {
         "name": "中号拎袋",
         "qty": 4,
-        "stock": 192
+        "stock": 196
       },
       {
         "name": "中号礼盒",
         "qty": 4,
-        "stock": 39
+        "stock": 43
       },
       {
         "name": "面膜 5片装",
         "qty": 3,
-        "stock": 313
+        "stock": 316
       },
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 1,
-        "stock": 309
+        "stock": 310
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-02T05:16:08Z"
+    "at": "2026-12-02T05:16:25Z"
   }
 }
