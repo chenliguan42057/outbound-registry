@@ -490,6 +490,7 @@
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-11-30T14:27:30Z"
+    "at": "2026-12-02T03:07:01Z",
+    "revoked": true
   }
 }
