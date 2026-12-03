@@ -831,5 +831,26 @@
     "typeText": "⬇ 调拨入",
     "colorKey": "in",
     "at": "2026-12-03T02:06:01Z"
+  },
+  "mx6wyf2dr0xan": {
+    "fp": "3df340a09205ae25",
+    "sheet": "赛迪斯",
+    "row": 118,
+    "rows": 2,
+    "items": [
+      {
+        "name": "大号蝴蝶结拎袋",
+        "qty": 100,
+        "stock": -59
+      },
+      {
+        "name": "定制化妆包",
+        "qty": 200,
+        "stock": 433
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-03T02:06:45Z"
   }
 }
