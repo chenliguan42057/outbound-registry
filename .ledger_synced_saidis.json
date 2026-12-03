@@ -908,5 +908,26 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-03T02:12:20Z"
+  },
+  "mx780epe124tv": {
+    "fp": "bd6066a440b49f26",
+    "sheet": "赛迪斯",
+    "row": 129,
+    "rows": 2,
+    "items": [
+      {
+        "name": "面膜 5片装",
+        "qty": 30,
+        "stock": 255
+      },
+      {
+        "name": "面膜 1片装",
+        "qty": 30,
+        "stock": 1099
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-03T07:15:58Z"
   }
 }
