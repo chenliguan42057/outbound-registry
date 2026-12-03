@@ -815,5 +815,21 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-02T02:00:43Z"
+  },
+  "mx6wxqkry11ny": {
+    "fp": "4a73df1e70e4698b",
+    "sheet": "赛迪斯",
+    "row": 117,
+    "rows": 1,
+    "items": [
+      {
+        "name": "大号蝴蝶结拎袋",
+        "qty": 100,
+        "stock": 41
+      }
+    ],
+    "typeText": "⬇ 调拨入",
+    "colorKey": "in",
+    "at": "2026-12-03T02:06:01Z"
   }
 }
