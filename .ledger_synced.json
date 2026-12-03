@@ -570,5 +570,26 @@
     "typeText": "调拨出",
     "colorKey": "gray",
     "at": "2026-12-03T02:06:15Z"
+  },
+  "mx71u9qd88d3x": {
+    "fp": "efb77f860061efc9",
+    "sheet": "深圳细胞",
+    "row": 70,
+    "rows": 2,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 1,
+        "stock": 218
+      },
+      {
+        "name": "小鹿牛皮纸袋 小",
+        "qty": 1,
+        "stock": 308
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-03T04:23:15Z"
   }
 }
