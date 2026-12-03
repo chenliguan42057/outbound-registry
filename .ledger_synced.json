@@ -554,5 +554,21 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-02T05:16:25Z"
+  },
+  "mx6wxs3m28vr8": {
+    "fp": "27a5c9bbc25b46a8",
+    "sheet": "深圳细胞",
+    "row": 69,
+    "rows": 1,
+    "items": [
+      {
+        "name": "大号蝴蝶结拎袋",
+        "qty": 100,
+        "stock": 164
+      }
+    ],
+    "typeText": "调拨出",
+    "colorKey": "gray",
+    "at": "2026-12-03T02:06:15Z"
   }
 }
