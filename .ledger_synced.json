@@ -591,5 +591,56 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-03T04:23:42Z"
+  },
+  "mx76mwgbgo0ib": {
+    "fp": "8e9e70b5ffaae168",
+    "sheet": "深圳细胞",
+    "row": 72,
+    "rows": 8,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 3,
+        "stock": 219
+      },
+      {
+        "name": "面膜 5片装",
+        "qty": 4,
+        "stock": 313
+      },
+      {
+        "name": "洁面慕斯 50ml",
+        "qty": 7,
+        "stock": 200
+      },
+      {
+        "name": "精粹水 120ml",
+        "qty": 7,
+        "stock": 173
+      },
+      {
+        "name": "精粹乳 80ml",
+        "qty": 4,
+        "stock": 229
+      },
+      {
+        "name": "精粹霜 50g",
+        "qty": 5,
+        "stock": 194
+      },
+      {
+        "name": "精粹水 30ml",
+        "qty": 7,
+        "stock": 301
+      },
+      {
+        "name": "精粹霜 15g",
+        "qty": 7,
+        "stock": 964
+      }
+    ],
+    "typeText": "⬇ 入库",
+    "colorKey": "in",
+    "at": "2026-12-03T06:37:28Z"
   }
 }
