@@ -1,0 +1,1 @@
+{"type":"recognize-confirm","warehouse":"saidis","kind":"out","stage":"confirmed","confirmedAt":"","_ts":1796282804483,"order":{"id":"mx780epe124tv","type":"out","time":"2026-12-03T15:15","picker":"JY202612030005","applicant":"M****","dept":"M****","purpose":"客户销售","entity":"赛迪斯法人","note":"自动识别","items":[{"name":"面膜 5片装","qty":30},{"name":"面膜 1片装","qty":30}]}}
