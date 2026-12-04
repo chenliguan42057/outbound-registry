@@ -642,5 +642,26 @@
     "typeText": "⬇ 入库",
     "colorKey": "in",
     "at": "2026-12-03T21:49:15Z"
+  },
+  "mx8mc697xsbz8": {
+    "fp": "ce5a45760952e393",
+    "sheet": "深圳细胞",
+    "row": 80,
+    "rows": 2,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 1,
+        "stock": 220
+      },
+      {
+        "name": "小号拎袋",
+        "qty": 1,
+        "stock": 263
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-04T06:44:48Z"
   }
 }
