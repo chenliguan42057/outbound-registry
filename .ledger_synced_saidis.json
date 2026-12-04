@@ -1026,5 +1026,21 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-04T01:58:10Z"
+  },
+  "mx8ttxnxek3sn": {
+    "fp": "d5954a2ea1c55788",
+    "sheet": "赛迪斯",
+    "row": 146,
+    "rows": 1,
+    "items": [
+      {
+        "name": "面膜 1片装",
+        "qty": 1,
+        "stock": 1319
+      }
+    ],
+    "typeText": "出库",
+    "colorKey": "cycle",
+    "at": "2026-12-04T10:15:29Z"
   }
 }
