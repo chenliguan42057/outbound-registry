@@ -689,5 +689,36 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-04T09:55:19Z"
+  },
+  "mx8y5bcylvdtv": {
+    "fp": "4c4b76678d47b5e2",
+    "sheet": "深圳细胞",
+    "row": 85,
+    "rows": 4,
+    "items": [
+      {
+        "name": "面膜 1片装",
+        "qty": 35,
+        "stock": 632
+      },
+      {
+        "name": "抽绳袋",
+        "qty": 4,
+        "stock": 567
+      },
+      {
+        "name": "精粹乳 30ml",
+        "qty": 1,
+        "stock": 352
+      },
+      {
+        "name": "小鹿牛皮纸袋 大",
+        "qty": 2,
+        "stock": 328
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-04T12:15:23Z"
   }
 }
