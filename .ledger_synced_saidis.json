@@ -1135,5 +1135,21 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-07T05:27:00Z"
+  },
+  "mxcvxm4ioeqpq": {
+    "fp": "712dba1b3c3aa34c",
+    "sheet": "赛迪斯",
+    "row": 159,
+    "rows": 1,
+    "items": [
+      {
+        "name": "小鹿牛皮纸袋 大",
+        "qty": 2,
+        "stock": 189
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-07T06:24:30Z"
   }
 }
