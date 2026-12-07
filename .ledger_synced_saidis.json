@@ -1042,5 +1042,21 @@
     "typeText": "出库",
     "colorKey": "cycle",
     "at": "2026-12-04T11:17:00Z"
+  },
+  "mxctlne8bg1ae": {
+    "fp": "1c5aac8370930d28",
+    "sheet": "赛迪斯",
+    "row": 147,
+    "rows": 1,
+    "items": [
+      {
+        "name": "精华液 30支装",
+        "qty": 5,
+        "stock": -16
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-07T05:19:15Z"
   }
 }
