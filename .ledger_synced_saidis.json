@@ -1151,5 +1151,26 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-07T06:24:47Z"
+  },
+  "mxecdcj2e6ym8": {
+    "fp": "ddcf1d476e1fbba5",
+    "sheet": "赛迪斯",
+    "row": 160,
+    "rows": 2,
+    "items": [
+      {
+        "name": "定制化妆包",
+        "qty": 20,
+        "stock": 401
+      },
+      {
+        "name": "小鹿牛皮纸袋 大",
+        "qty": 1,
+        "stock": 190
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-08T06:52:24Z"
   }
 }
