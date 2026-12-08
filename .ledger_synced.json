@@ -738,7 +738,7 @@
     "at": "2026-12-08T08:35:25Z"
   },
   "mxedl7or8djwc": {
-    "fp": "847895076c8669a4",
+    "fp": "f558cb0a5c311e6b",
     "sheet": "深圳细胞",
     "row": 90,
     "rows": 2,
@@ -746,17 +746,17 @@
       {
         "name": "精华液 20支装",
         "qty": 20,
-        "stock": 193
+        "stock": 184
       },
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 10,
-        "stock": 298
+        "stock": 304
       }
     ],
     "typeText": "借出",
     "colorKey": "borrow",
-    "at": "2026-12-08T07:27:20Z"
+    "at": "2026-12-08T09:22:59Z"
   },
   "mxeha1dyah74x": {
     "fp": "d28fef7f711e1fe7",
