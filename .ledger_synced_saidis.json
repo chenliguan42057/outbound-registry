@@ -1187,6 +1187,7 @@
     ],
     "typeText": "出库",
     "colorKey": "cycle",
-    "at": "2026-12-08T08:58:43Z"
+    "at": "2026-12-08T09:09:22Z",
+    "revoked": true
   }
 }
