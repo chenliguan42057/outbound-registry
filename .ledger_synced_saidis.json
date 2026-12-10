@@ -1207,7 +1207,7 @@
     "at": "2026-12-09T06:10:04Z"
   },
   "mxha46aus21wi": {
-    "fp": "038541c13c196dd2",
+    "fp": "530eb3fa521c2092",
     "sheet": "赛迪斯",
     "row": 164,
     "rows": 6,
@@ -1215,36 +1215,36 @@
       {
         "name": "精华液 20支装",
         "qty": 1,
-        "stock": 206
+        "stock": 207
       },
       {
         "name": "面膜 5片装",
         "qty": 1,
-        "stock": 213
+        "stock": 214
       },
       {
         "name": "洁面慕斯 150ml",
         "qty": 1,
-        "stock": 233
+        "stock": 234
       },
       {
         "name": "精粹水 120ml",
         "qty": 1,
-        "stock": 188
+        "stock": 189
       },
       {
         "name": "精粹乳 80ml",
         "qty": 1,
-        "stock": 228
+        "stock": 229
       },
       {
         "name": "精粹霜 50g",
         "qty": 1,
-        "stock": 241
+        "stock": 242
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-10T08:12:37Z"
+    "at": "2026-12-10T08:13:53Z"
   }
 }
