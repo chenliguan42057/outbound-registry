@@ -1,0 +1,1 @@
+{"_ts":1796890141079,"type":"remind","kind":"borrow","warehouse":"shenzhen","orders":[{"id":"mxh9xrxlbnfgo","type":"out","time":"2026-12-10T16:06","picker":"杨丽红21301","dept":"销售一部","purpose":"客户销售","entity":"深圳细胞法人","note":"借用后还","status":"pending","borrowed":true,"borrowStage":"borrowed","items":[{"name":"面膜 5片装","qty":1}],"returned":{},"photoUrls":[]}]}
