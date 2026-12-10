@@ -862,5 +862,26 @@
     "typeText": "借出",
     "colorKey": "borrow",
     "at": "2026-12-10T08:09:10Z"
+  },
+  "mxha13dpr4jel": {
+    "fp": "83e300f0a0945839",
+    "sheet": "深圳细胞",
+    "row": 102,
+    "rows": 2,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 5,
+        "stock": 121
+      },
+      {
+        "name": "小鹿牛皮纸袋 小",
+        "qty": 2,
+        "stock": 272
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-10T08:10:10Z"
   }
 }
