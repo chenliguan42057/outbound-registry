@@ -796,7 +796,7 @@
     "at": "2026-12-08T20:52:24Z"
   },
   "mxgw15utc3t08": {
-    "fp": "e3a4983271b833a1",
+    "fp": "f99a9df2dfc8b299",
     "sheet": "深圳细胞",
     "row": 95,
     "rows": 3,
@@ -817,8 +817,8 @@
         "stock": 264
       }
     ],
-    "typeText": "出库(识别)",
-    "colorKey": "cycle",
-    "at": "2026-12-10T01:38:21Z"
+    "typeText": "借出",
+    "colorKey": "borrow",
+    "at": "2026-12-10T01:38:37Z"
   }
 }
