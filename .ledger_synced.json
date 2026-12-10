@@ -846,5 +846,21 @@
     "typeText": "差额",
     "colorKey": "gray",
     "at": "2026-12-10T07:01:50Z"
+  },
+  "mxh9xrxlbnfgo": {
+    "fp": "dc6b4a550a30579e",
+    "sheet": "深圳细胞",
+    "row": 101,
+    "rows": 1,
+    "items": [
+      {
+        "name": "面膜 5片装",
+        "qty": 1,
+        "stock": 311
+      }
+    ],
+    "typeText": "出库",
+    "colorKey": "cycle",
+    "at": "2026-12-10T08:07:38Z"
   }
 }
