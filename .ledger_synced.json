@@ -794,5 +794,31 @@
     "typeText": "差额",
     "colorKey": "gray",
     "at": "2026-12-08T20:52:24Z"
+  },
+  "mxgw15utc3t08": {
+    "fp": "e3a4983271b833a1",
+    "sheet": "深圳细胞",
+    "row": 95,
+    "rows": 3,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 60,
+        "stock": 124
+      },
+      {
+        "name": "面膜 5片装",
+        "qty": 60,
+        "stock": 252
+      },
+      {
+        "name": "小鹿牛皮纸袋 小",
+        "qty": 40,
+        "stock": 264
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-10T01:38:21Z"
   }
 }
