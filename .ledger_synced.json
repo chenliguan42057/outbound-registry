@@ -1,6 +1,6 @@
 {
   "mwlspii6fl7rg": {
-    "fp": "ba8c159b82a4139e",
+    "fp": "735c729e6f6b8604",
     "sheet": "深圳细胞",
     "row": 2,
     "rows": 1,
@@ -8,15 +8,15 @@
       {
         "name": "精华液 20支装",
         "qty": 20,
-        "stock": 130
+        "stock": 121
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:25Z"
+    "at": "2026-12-11T22:25:00Z"
   },
   "mwlxde68eydrv": {
-    "fp": "bad274b1137d270a",
+    "fp": "82bb87ac2bb15f72",
     "sheet": "深圳细胞",
     "row": 3,
     "rows": 2,
@@ -24,20 +24,20 @@
       {
         "name": "精华液 20支装",
         "qty": 2,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 1,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:26Z"
+    "at": "2026-12-11T22:25:01Z"
   },
   "mwn8m887rwjjg": {
-    "fp": "e077a58a4cc44c58",
+    "fp": "32f25731b7ec4ef6",
     "sheet": "深圳细胞",
     "row": 5,
     "rows": 3,
@@ -45,7 +45,7 @@
       {
         "name": "精华液 20支装",
         "qty": 2,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "面膜 5片装",
@@ -55,15 +55,15 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 6,
-        "stock": 324
+        "stock": 322
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:27Z"
+    "at": "2026-12-11T22:25:02Z"
   },
   "mwrekem6qad2e": {
-    "fp": "2fc7b1366aac1597",
+    "fp": "d9a97aee60e7ffc2",
     "sheet": "深圳细胞",
     "row": 8,
     "rows": 6,
@@ -96,15 +96,15 @@
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 1,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "出库",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:28Z"
+    "at": "2026-12-11T22:25:03Z"
   },
   "mwsokwf7phy4v": {
-    "fp": "d20df4572e29a40c",
+    "fp": "20ced4c5e7834251",
     "sheet": "深圳细胞",
     "row": 14,
     "rows": 5,
@@ -112,7 +112,7 @@
       {
         "name": "精华液 20支装",
         "qty": 2,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "精华液 5支装",
@@ -137,10 +137,10 @@
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:29Z"
+    "at": "2026-12-11T22:25:04Z"
   },
   "mwt04urf8v49w": {
-    "fp": "5e5619e0e1a8fb13",
+    "fp": "63fbd44470645a76",
     "sheet": "深圳细胞",
     "row": 19,
     "rows": 1,
@@ -148,15 +148,15 @@
       {
         "name": "精华液 20支装",
         "qty": 4,
-        "stock": 130
+        "stock": 121
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:30Z"
+    "at": "2026-12-11T22:25:05Z"
   },
   "mwue4ln8sxt9h": {
-    "fp": "2bd0523584814251",
+    "fp": "2fc925594b0ea1c6",
     "sheet": "深圳细胞",
     "row": 20,
     "rows": 2,
@@ -164,20 +164,20 @@
       {
         "name": "精华液 20支装",
         "qty": 4,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 2,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:31Z"
+    "at": "2026-12-11T22:25:06Z"
   },
   "mwue592buo2yp": {
-    "fp": "783ae6509ab0372d",
+    "fp": "113dfd83be7f9618",
     "sheet": "深圳细胞",
     "row": 22,
     "rows": 3,
@@ -185,25 +185,25 @@
       {
         "name": "精华液 20支装",
         "qty": 8,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 2,
-        "stock": 324
+        "stock": 322
       },
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 1,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:32Z"
+    "at": "2026-12-11T22:25:07Z"
   },
   "mwue6ow5j8xl5": {
-    "fp": "eb3a279eb7db7b88",
+    "fp": "791fdca61192a235",
     "sheet": "深圳细胞",
     "row": 25,
     "rows": 4,
@@ -211,7 +211,7 @@
       {
         "name": "精华液 20支装",
         "qty": 1,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "面膜 5片装",
@@ -226,12 +226,12 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 1,
-        "stock": 324
+        "stock": 322
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:33Z"
+    "at": "2026-12-11T22:25:08Z"
   },
   "mwvj4ir02s8b3": {
     "fp": "822bb4a4d1f22f33",
@@ -255,7 +255,7 @@
     "at": "2026-11-26T13:08:49Z"
   },
   "mwx89t8hligp9": {
-    "fp": "3c161e439537fab2",
+    "fp": "26aba96a2dadf0c9",
     "sheet": "深圳细胞",
     "row": 31,
     "rows": 2,
@@ -268,15 +268,15 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 1,
-        "stock": 324
+        "stock": 322
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-08T08:35:10Z"
+    "at": "2026-12-11T22:25:09Z"
   },
   "mwxd2bti4q6nn": {
-    "fp": "a2b64422701ab5b8",
+    "fp": "960c87a53b1f1baa",
     "sheet": "深圳细胞",
     "row": 33,
     "rows": 8,
@@ -304,7 +304,7 @@
       {
         "name": "精粹霜 50g",
         "qty": 3,
-        "stock": 199
+        "stock": 179
       },
       {
         "name": "洁面慕斯 150ml",
@@ -319,15 +319,15 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 3,
-        "stock": 324
+        "stock": 322
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-10T10:49:11Z"
+    "at": "2026-12-11T22:25:10Z"
   },
   "mx1nf843t6ti6": {
-    "fp": "5b05b6956ee16797",
+    "fp": "f1d4671bae252033",
     "sheet": "深圳细胞",
     "row": 41,
     "rows": 2,
@@ -335,20 +335,20 @@
       {
         "name": "精华液 20支装",
         "qty": 2,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 1,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:34Z"
+    "at": "2026-12-11T22:25:11Z"
   },
   "mx1nizqw6rjug": {
-    "fp": "ba8b5bdf95fb3b3b",
+    "fp": "6fbf4ffc3ef89bd5",
     "sheet": "深圳细胞",
     "row": 43,
     "rows": 3,
@@ -361,7 +361,7 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 1,
-        "stock": 324
+        "stock": 322
       },
       {
         "name": "面膜 1片装",
@@ -371,10 +371,10 @@
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-08T08:35:13Z"
+    "at": "2026-12-11T22:25:12Z"
   },
   "mx1o4uz0t6i58": {
-    "fp": "7b5cf449809c84c5",
+    "fp": "eaf87b53269542f2",
     "sheet": "深圳细胞",
     "row": 46,
     "rows": 2,
@@ -387,15 +387,15 @@
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 1,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "出库",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:35Z"
+    "at": "2026-12-11T22:25:13Z"
   },
   "mx1o7a6hnqfy8": {
-    "fp": "4bf29fb74b23093c",
+    "fp": "3938de7d9a484b8c",
     "sheet": "深圳细胞",
     "row": 48,
     "rows": 2,
@@ -403,20 +403,20 @@
       {
         "name": "精华液 20支装",
         "qty": 1,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 1,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "出库",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:36Z"
+    "at": "2026-12-11T22:25:14Z"
   },
   "mx1o988x5o61q": {
-    "fp": "10fe366542db320d",
+    "fp": "9b1c80985231c215",
     "sheet": "深圳细胞",
     "row": 50,
     "rows": 3,
@@ -434,12 +434,12 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 2,
-        "stock": 324
+        "stock": 322
       }
     ],
     "typeText": "出库",
     "colorKey": "cycle",
-    "at": "2026-12-08T08:35:16Z"
+    "at": "2026-12-11T22:25:15Z"
   },
   "mx2w8xnfjp4q7": {
     "fp": "e966c2e3594bf95e",
@@ -494,7 +494,7 @@
     "revoked": true
   },
   "mx5kgvl9ibeen": {
-    "fp": "ab8d7ee4f8edd8ec",
+    "fp": "fa08f94424345f53",
     "sheet": "深圳细胞",
     "row": 61,
     "rows": 1,
@@ -502,15 +502,15 @@
       {
         "name": "精华液 20支装",
         "qty": 8,
-        "stock": 130
+        "stock": 121
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:37Z"
+    "at": "2026-12-11T22:25:16Z"
   },
   "mx5oaen3ttoyi": {
-    "fp": "cc738a2a822dd3ac",
+    "fp": "bc995bc25e6c5799",
     "sheet": "深圳细胞",
     "row": 62,
     "rows": 7,
@@ -518,7 +518,7 @@
       {
         "name": "精华液 20支装",
         "qty": 8,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "精华液 5支装",
@@ -548,12 +548,12 @@
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 1,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:38Z"
+    "at": "2026-12-11T22:25:17Z"
   },
   "mx6wxs3m28vr8": {
     "fp": "27f5363ccfb571b3",
@@ -572,7 +572,7 @@
     "at": "2026-12-03T21:49:13Z"
   },
   "mx71u9qd88d3x": {
-    "fp": "f28f688007dbde03",
+    "fp": "844bfea6dc08aae7",
     "sheet": "深圳细胞",
     "row": 70,
     "rows": 2,
@@ -580,20 +580,20 @@
       {
         "name": "精华液 20支装",
         "qty": 1,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 1,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:39Z"
+    "at": "2026-12-11T22:25:18Z"
   },
   "mx76mwgbgo0ib": {
-    "fp": "35eb433968b53a24",
+    "fp": "9bdebd3337c857c1",
     "sheet": "深圳细胞",
     "row": 72,
     "rows": 8,
@@ -601,7 +601,7 @@
       {
         "name": "精华液 20支装",
         "qty": 3,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "面膜 5片装",
@@ -626,7 +626,7 @@
       {
         "name": "精粹霜 50g",
         "qty": 5,
-        "stock": 199
+        "stock": 179
       },
       {
         "name": "精粹水 30ml",
@@ -641,10 +641,10 @@
     ],
     "typeText": "⬇ 入库",
     "colorKey": "in",
-    "at": "2026-12-11T04:45:40Z"
+    "at": "2026-12-11T22:25:19Z"
   },
   "mx8mc697xsbz8": {
-    "fp": "7c7f620e81897947",
+    "fp": "067409e56666b425",
     "sheet": "深圳细胞",
     "row": 80,
     "rows": 2,
@@ -652,20 +652,20 @@
       {
         "name": "精华液 20支装",
         "qty": 1,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "小号拎袋",
         "qty": 1,
-        "stock": 263
+        "stock": 253
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:41Z"
+    "at": "2026-12-11T22:25:21Z"
   },
   "mx8t4tfn5y3nz": {
-    "fp": "189d8e5805904a7e",
+    "fp": "e034ffb541d68bf6",
     "sheet": "深圳细胞",
     "row": 82,
     "rows": 3,
@@ -673,7 +673,7 @@
       {
         "name": "精华液 20支装",
         "qty": 5,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "面膜 5片装",
@@ -683,15 +683,15 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 4,
-        "stock": 324
+        "stock": 322
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:42Z"
+    "at": "2026-12-11T22:25:22Z"
   },
   "mx8y5bcylvdtv": {
-    "fp": "2b26067b21261bbb",
+    "fp": "c0b3686f17724a3f",
     "sheet": "深圳细胞",
     "row": 85,
     "rows": 4,
@@ -714,15 +714,15 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 2,
-        "stock": 324
+        "stock": 322
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-08T08:35:24Z"
+    "at": "2026-12-11T22:25:23Z"
   },
   "mxecdw0g7wgi0": {
-    "fp": "d650e81640881bd9",
+    "fp": "fdc8b6f91943488c",
     "sheet": "深圳细胞",
     "row": 89,
     "rows": 1,
@@ -730,15 +730,15 @@
       {
         "name": "精华液 20支装",
         "qty": 2,
-        "stock": 130
+        "stock": 121
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:43Z"
+    "at": "2026-12-11T22:25:24Z"
   },
   "mxedl7or8djwc": {
-    "fp": "560d4867c7754908",
+    "fp": "bcf5c32bc8040346",
     "sheet": "深圳细胞",
     "row": 90,
     "rows": 2,
@@ -746,20 +746,20 @@
       {
         "name": "精华液 20支装",
         "qty": 20,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 10,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "借出",
     "colorKey": "borrow",
-    "at": "2026-12-11T04:45:44Z"
+    "at": "2026-12-11T22:25:25Z"
   },
   "mxeha1dyah74x": {
-    "fp": "76b7e408e7067dea",
+    "fp": "ebcfc4da2781f57e",
     "sheet": "深圳细胞",
     "row": 92,
     "rows": 1,
@@ -767,15 +767,15 @@
       {
         "name": "精华液 20支装",
         "qty": 20,
-        "stock": 130
+        "stock": 121
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:45Z"
+    "at": "2026-12-11T22:25:26Z"
   },
   "mxehqovo6dn7a": {
-    "fp": "81b1ebfe97ab47fb",
+    "fp": "36e9f561a85e21fb",
     "sheet": "深圳细胞",
     "row": 93,
     "rows": 2,
@@ -783,20 +783,20 @@
       {
         "name": "精华液 20支装",
         "qty": 9,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 4,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "差额",
     "colorKey": "gray",
-    "at": "2026-12-11T04:45:46Z"
+    "at": "2026-12-11T22:25:27Z"
   },
   "mxgw15utc3t08": {
-    "fp": "04b355767ba2441e",
+    "fp": "922eb0c68d2c877f",
     "sheet": "深圳细胞",
     "row": 95,
     "rows": 3,
@@ -804,7 +804,7 @@
       {
         "name": "精华液 20支装",
         "qty": 60,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "面膜 5片装",
@@ -814,15 +814,15 @@
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 40,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "借出",
     "colorKey": "borrow",
-    "at": "2026-12-11T04:45:47Z"
+    "at": "2026-12-11T22:25:28Z"
   },
   "mxh70jme2bklo": {
-    "fp": "49a210c06ea5a7d5",
+    "fp": "e5ede038d6871e05",
     "sheet": "深圳细胞",
     "row": 98,
     "rows": 3,
@@ -830,7 +830,7 @@
       {
         "name": "精华液 20支装",
         "qty": 58,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "面膜 5片装",
@@ -840,12 +840,12 @@
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 30,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "差额",
     "colorKey": "gray",
-    "at": "2026-12-11T04:45:48Z"
+    "at": "2026-12-11T22:25:29Z"
   },
   "mxh9xrxlbnfgo": {
     "fp": "744028cae660aa55",
@@ -864,7 +864,7 @@
     "at": "2026-12-10T08:09:10Z"
   },
   "mxha13dpr4jel": {
-    "fp": "e83bb00792b24f00",
+    "fp": "abf2cfc972e762b5",
     "sheet": "深圳细胞",
     "row": 102,
     "rows": 2,
@@ -872,20 +872,20 @@
       {
         "name": "精华液 20支装",
         "qty": 5,
-        "stock": 130
+        "stock": 121
       },
       {
         "name": "小鹿牛皮纸袋 小",
         "qty": 2,
-        "stock": 276
+        "stock": 272
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T04:45:49Z"
+    "at": "2026-12-11T22:25:30Z"
   },
   "mxilmxnr182g9": {
-    "fp": "4df1436fe83d6e71",
+    "fp": "e9484ee39e6df452",
     "sheet": "深圳细胞",
     "row": 104,
     "rows": 3,
@@ -893,25 +893,25 @@
       {
         "name": "精粹霜 50g",
         "qty": 20,
-        "stock": 199
+        "stock": 179
       },
       {
         "name": "小号拎袋",
         "qty": 10,
-        "stock": 263
+        "stock": 253
       },
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 2,
-        "stock": 324
+        "stock": 322
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T06:23:07Z"
+    "at": "2026-12-11T22:25:31Z"
   },
   "mxit1wr7lftrr": {
-    "fp": "94c14c94b982a7eb",
+    "fp": "71d193dc9c416507",
     "sheet": "深圳细胞",
     "row": 107,
     "rows": 2,
@@ -919,20 +919,20 @@
       {
         "name": "精华液 20支装",
         "qty": 2,
-        "stock": 119
+        "stock": 121
       },
       {
         "name": "小号拎袋",
         "qty": 4,
-        "stock": 259
+        "stock": 253
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T09:50:27Z"
+    "at": "2026-12-11T22:25:32Z"
   },
   "mxit8i6zmgyqk": {
-    "fp": "7e6a2eec22eaef4f",
+    "fp": "22fe96651d414661",
     "sheet": "深圳细胞",
     "row": 109,
     "rows": 9,
@@ -940,51 +940,51 @@
       {
         "name": "面膜 5片装",
         "qty": 19,
-        "stock": 260
+        "stock": 279
       },
       {
         "name": "洁面慕斯 150ml",
         "qty": 1,
-        "stock": 205
+        "stock": 206
       },
       {
         "name": "精粹水 120ml",
         "qty": 1,
-        "stock": 179
+        "stock": 180
       },
       {
         "name": "精粹乳 80ml",
         "qty": 1,
-        "stock": 232
+        "stock": 233
       },
       {
         "name": "精粹霜 50g",
         "qty": 1,
-        "stock": 178
+        "stock": 179
       },
       {
         "name": "大号蝴蝶结拎袋",
         "qty": 1,
-        "stock": 63
+        "stock": 64
       },
       {
         "name": "大号蝴蝶结礼盒",
         "qty": 1,
-        "stock": 168
+        "stock": 169
       },
       {
         "name": "小号拎袋",
         "qty": 9,
-        "stock": 240
+        "stock": 253
       },
       {
         "name": "中号拎袋",
         "qty": 5,
-        "stock": 187
+        "stock": 192
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-11T09:55:37Z"
+    "at": "2026-12-11T22:25:33Z"
   }
 }
