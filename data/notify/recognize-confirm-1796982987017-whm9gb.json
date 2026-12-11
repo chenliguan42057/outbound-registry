@@ -1,0 +1,1 @@
+{"type":"recognize-confirm","warehouse":"shenzhen","kind":"out","stage":"confirmed","confirmedAt":"","_ts":1796982987017,"order":{"id":"mxit1wr7lftrr","type":"out","time":"2026-12-11T17:50","picker":"JY202612110008","applicant":"云全新","dept":"云全新","purpose":"客户销售","entity":"深圳细胞法人","note":"自动识别","items":[{"name":"精华液 20支装","qty":2},{"name":"小号拎袋","qty":4}]}}
