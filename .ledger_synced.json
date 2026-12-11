@@ -883,5 +883,31 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-11T04:45:49Z"
+  },
+  "mxilmxnr182g9": {
+    "fp": "baf68c61134be971",
+    "sheet": "深圳细胞",
+    "row": 104,
+    "rows": 3,
+    "items": [
+      {
+        "name": "精粹霜 50g",
+        "qty": 20,
+        "stock": 179
+      },
+      {
+        "name": "小号拎袋",
+        "qty": 10,
+        "stock": 253
+      },
+      {
+        "name": "小鹿牛皮纸袋 大",
+        "qty": 2,
+        "stock": 322
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-11T06:22:51Z"
   }
 }
