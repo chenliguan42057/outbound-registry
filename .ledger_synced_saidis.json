@@ -1308,5 +1308,26 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-14T01:49:59Z"
+  },
+  "mxmv7g00r7hkk": {
+    "fp": "3600a68420f32e99",
+    "sheet": "赛迪斯",
+    "row": 178,
+    "rows": 2,
+    "items": [
+      {
+        "name": "中号拎袋",
+        "qty": 50,
+        "stock": 473
+      },
+      {
+        "name": "小号拎袋",
+        "qty": 50,
+        "stock": 86
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-14T06:01:53Z"
   }
 }
