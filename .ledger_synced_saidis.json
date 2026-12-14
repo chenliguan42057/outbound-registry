@@ -1329,5 +1329,76 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-14T06:01:53Z"
+  },
+  "mxmv8vhqhbuwl": {
+    "fp": "8f34674ae1401248",
+    "sheet": "赛迪斯",
+    "row": 180,
+    "rows": 12,
+    "items": [
+      {
+        "name": "精华液 30支装",
+        "qty": 6,
+        "stock": 13
+      },
+      {
+        "name": "1盒装光栅手提袋",
+        "qty": 6,
+        "stock": 34
+      },
+      {
+        "name": "洁面慕斯 150ml",
+        "qty": 30,
+        "stock": 203
+      },
+      {
+        "name": "洁面慕斯 50ml",
+        "qty": 30,
+        "stock": 128
+      },
+      {
+        "name": "精粹水 120ml",
+        "qty": 30,
+        "stock": 158
+      },
+      {
+        "name": "精粹水 30ml",
+        "qty": 30,
+        "stock": 189
+      },
+      {
+        "name": "精粹乳 80ml",
+        "qty": 30,
+        "stock": 198
+      },
+      {
+        "name": "精粹乳 30ml",
+        "qty": 30,
+        "stock": 194
+      },
+      {
+        "name": "精粹霜 50g",
+        "qty": 30,
+        "stock": 211
+      },
+      {
+        "name": "精粹霜 15g",
+        "qty": 30,
+        "stock": 165
+      },
+      {
+        "name": "小号拎袋",
+        "qty": 30,
+        "stock": 56
+      },
+      {
+        "name": "小号礼盒",
+        "qty": 30,
+        "stock": 99
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-14T06:02:59Z"
   }
 }
