@@ -1007,5 +1007,41 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-14T02:42:23Z"
+  },
+  "mxohq6f1wyx1z": {
+    "fp": "1b76aa380b03f3f0",
+    "sheet": "深圳细胞",
+    "row": 120,
+    "rows": 5,
+    "items": [
+      {
+        "name": "精华液 5支装",
+        "qty": 6,
+        "stock": 327
+      },
+      {
+        "name": "面膜 1片装",
+        "qty": 6,
+        "stock": 626
+      },
+      {
+        "name": "中号拎袋",
+        "qty": 2,
+        "stock": 185
+      },
+      {
+        "name": "中号礼盒",
+        "qty": 2,
+        "stock": 37
+      },
+      {
+        "name": "精华液 20支装",
+        "qty": 1,
+        "stock": 118
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-15T09:20:02Z"
   }
 }
