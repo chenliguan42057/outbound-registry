@@ -1605,5 +1605,21 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-15T09:20:33Z"
+  },
+  "mxoihrcrbh434": {
+    "fp": "ef4892f814558ca8",
+    "sheet": "赛迪斯",
+    "row": 222,
+    "rows": 1,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 2,
+        "stock": 194
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-15T09:41:30Z"
   }
 }
