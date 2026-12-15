@@ -1527,5 +1527,51 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-15T03:58:35Z"
+  },
+  "mxogon78b0avt": {
+    "fp": "b8190667bff842a0",
+    "sheet": "赛迪斯",
+    "row": 213,
+    "rows": 7,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 2,
+        "stock": 196
+      },
+      {
+        "name": "精华液 单支装",
+        "qty": 15,
+        "stock": 1428
+      },
+      {
+        "name": "精华液 5支装",
+        "qty": 2,
+        "stock": 833
+      },
+      {
+        "name": "精粹乳 1ml",
+        "qty": 6,
+        "stock": 304
+      },
+      {
+        "name": "精粹霜 1g",
+        "qty": 6,
+        "stock": 722
+      },
+      {
+        "name": "中号拎袋",
+        "qty": 1,
+        "stock": 522
+      },
+      {
+        "name": "小鹿牛皮纸袋 大",
+        "qty": 1,
+        "stock": 186
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-15T08:50:53Z"
   }
 }
