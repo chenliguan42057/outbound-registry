@@ -1122,7 +1122,7 @@
     "at": "2026-12-16T05:59:43Z"
   },
   "mxpwro7ylwf35": {
-    "fp": "88f96e0c00b55406",
+    "fp": "5413eb13e134d2c1",
     "sheet": "深圳细胞",
     "row": 136,
     "rows": 7,
@@ -1130,41 +1130,41 @@
       {
         "name": "洁面慕斯 150ml",
         "qty": 15,
-        "stock": 190
+        "stock": 205
       },
       {
         "name": "精粹水 120ml",
         "qty": 15,
-        "stock": 164
+        "stock": 179
       },
       {
         "name": "精粹乳 80ml",
         "qty": 15,
-        "stock": 217
+        "stock": 232
       },
       {
         "name": "精粹霜 50g",
         "qty": 15,
-        "stock": 163
+        "stock": 178
       },
       {
         "name": "中号拎袋",
         "qty": 15,
-        "stock": 170
+        "stock": 185
       },
       {
         "name": "中号礼盒",
         "qty": 15,
-        "stock": 22
+        "stock": 37
       },
       {
         "name": "定制化妆包",
         "qty": 8,
-        "stock": 0
+        "stock": 8
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-16T09:08:55Z"
+    "at": "2026-12-16T09:09:19Z"
   }
 }
