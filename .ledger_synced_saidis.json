@@ -1653,5 +1653,21 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-16T09:10:19Z"
+  },
+  "mxr6zl9tw1xz2": {
+    "fp": "6248bf069564f480",
+    "sheet": "赛迪斯",
+    "row": 225,
+    "rows": 1,
+    "items": [
+      {
+        "name": "定制化妆包",
+        "qty": 7,
+        "stock": 372
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-17T06:43:16Z"
   }
 }
