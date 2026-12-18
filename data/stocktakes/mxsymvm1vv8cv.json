@@ -1,0 +1,1 @@
+{"id":"mxsymvm1vv8cv","_ts":1797596654473,"time":"2026-12-18T20:24","kind":"stocktake","warehouse":"shenzhen","picker":"盘点校准","dept":"盘点校准","purpose":"盘点调整","note":"盘盈 +4 / 盘亏 -80","_local":true,"items":[{"name":"面膜 5片装","book":139,"actual":59,"diff":-80},{"name":"面膜 1片装","book":117,"actual":121,"diff":4}]}
