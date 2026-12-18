@@ -1240,7 +1240,7 @@
     "at": "2026-12-17T10:32:51Z"
   },
   "mxssi2d62u7z6": {
-    "fp": "2cb1a2f0fa0cf9d2",
+    "fp": "85ab43f0a19ead4f",
     "sheet": "深圳细胞",
     "row": 153,
     "rows": 1,
@@ -1248,12 +1248,12 @@
       {
         "name": "中号拎袋",
         "qty": 15,
-        "stock": 140
+        "stock": 155
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-18T09:32:54Z"
+    "at": "2026-12-18T09:42:34Z"
   },
   "mxssilrk05rj9": {
     "fp": "49e5a14d7a18dd16",
