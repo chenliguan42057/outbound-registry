@@ -1810,5 +1810,26 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-18T09:37:08Z"
+  },
+  "mxsso8nlj8lh1": {
+    "fp": "1a53b8955cb56da7",
+    "sheet": "赛迪斯",
+    "row": 242,
+    "rows": 2,
+    "items": [
+      {
+        "name": "精华液 5支装",
+        "qty": 5,
+        "stock": 659
+      },
+      {
+        "name": "小号拎袋",
+        "qty": 1,
+        "stock": 35
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-18T09:37:37Z"
   }
 }
