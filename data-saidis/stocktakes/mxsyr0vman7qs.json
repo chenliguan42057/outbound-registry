@@ -1,0 +1,1 @@
+{"id":"mxsyr0vman7qs","_ts":1797596847923,"time":"2026-12-18T20:27","kind":"stocktake","warehouse":"saidis","picker":"盘点校准","dept":"盘点校准","purpose":"盘点调整","note":"盘盈 +80 / 盘亏 -4","_local":true,"items":[{"name":"面膜 5片装","book":328,"actual":408,"diff":80},{"name":"面膜 1片装","book":1496,"actual":1492,"diff":-4}]}
