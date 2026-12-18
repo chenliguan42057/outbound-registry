@@ -1254,5 +1254,31 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-18T09:32:54Z"
+  },
+  "mxssilrk05rj9": {
+    "fp": "49e5a14d7a18dd16",
+    "sheet": "深圳细胞",
+    "row": 154,
+    "rows": 3,
+    "items": [
+      {
+        "name": "精华液 30支装",
+        "qty": 23,
+        "stock": -23
+      },
+      {
+        "name": "精华液 5支装",
+        "qty": 124,
+        "stock": 76
+      },
+      {
+        "name": "1盒装光栅手提袋",
+        "qty": 9,
+        "stock": -9
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-18T09:33:28Z"
   }
 }
