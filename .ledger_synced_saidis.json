@@ -1851,7 +1851,8 @@
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-18T09:41:13Z"
+    "at": "2026-12-18T12:30:15Z",
+    "revoked": true
   },
   "mxssj9hj638pp": {
     "fp": "8b9d83f7eb6d4492",
