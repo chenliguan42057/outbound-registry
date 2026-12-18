@@ -1722,5 +1722,31 @@
       "at": "2026-12-18T09:34:39Z",
       "err": "HTTP Error 504: Gateway Time-out"
     }
+  },
+  "mxsskbgduoigc": {
+    "fp": "bb6bd7dc5a92ad72",
+    "sheet": "赛迪斯",
+    "row": 231,
+    "rows": 3,
+    "items": [
+      {
+        "name": "精华液 30支装",
+        "qty": 2,
+        "stock": -4
+      },
+      {
+        "name": "精华液 5支装",
+        "qty": 26,
+        "stock": 688
+      },
+      {
+        "name": "1盒装光栅手提袋",
+        "qty": 16,
+        "stock": -12
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-18T09:35:13Z"
   }
 }
