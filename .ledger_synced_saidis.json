@@ -1831,5 +1831,26 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-18T09:37:37Z"
+  },
+  "mxssolsp69krv": {
+    "fp": "210e869c399a3551",
+    "sheet": "赛迪斯",
+    "row": 244,
+    "rows": 2,
+    "items": [
+      {
+        "name": "精华液 30支装",
+        "qty": 1,
+        "stock": -9
+      },
+      {
+        "name": "精华液 5支装",
+        "qty": 4,
+        "stock": 655
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-18T09:38:04Z"
   }
 }
