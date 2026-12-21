@@ -2026,5 +2026,51 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-21T08:10:24Z"
+  },
+  "mxx286adwppbt": {
+    "fp": "2598fe3c2cbddb8d",
+    "sheet": "赛迪斯",
+    "row": 269,
+    "rows": 7,
+    "items": [
+      {
+        "name": "洁面慕斯 50ml",
+        "qty": 4,
+        "stock": 93
+      },
+      {
+        "name": "精粹乳 30ml",
+        "qty": 4,
+        "stock": 359
+      },
+      {
+        "name": "精粹水 30ml",
+        "qty": 4,
+        "stock": 354
+      },
+      {
+        "name": "精粹霜 15g",
+        "qty": 4,
+        "stock": 786
+      },
+      {
+        "name": "精华液 5支装",
+        "qty": 4,
+        "stock": 927
+      },
+      {
+        "name": "面膜 1片装",
+        "qty": 4,
+        "stock": 1488
+      },
+      {
+        "name": "定制化妆包",
+        "qty": 4,
+        "stock": 351
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-21T09:16:11Z"
   }
 }
