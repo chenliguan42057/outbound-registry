@@ -1358,5 +1358,31 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-21T08:06:39Z"
+  },
+  "mxwzt22893pvj": {
+    "fp": "e2cc3c5f15e30c0f",
+    "sheet": "深圳细胞",
+    "row": 168,
+    "rows": 3,
+    "items": [
+      {
+        "name": "精粹水 120ml",
+        "qty": 2,
+        "stock": 147
+      },
+      {
+        "name": "面膜 5片装",
+        "qty": 2,
+        "stock": 56
+      },
+      {
+        "name": "小鹿牛皮纸袋 小",
+        "qty": 1,
+        "stock": 270
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-21T08:08:23Z"
   }
 }
