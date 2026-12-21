@@ -1,0 +1,1 @@
+{"type":"recognize-confirm","warehouse":"shenzhen","kind":"out","stage":"confirmed","confirmedAt":"","_ts":1797840979582,"order":{"id":"mxwzttsu5vkk0","type":"out","time":"2026-12-21T16:08","picker":"JY202612210004","applicant":"华大智造","dept":"华大智造","purpose":"客户销售","entity":"深圳细胞法人","note":"自动识别","items":[{"name":"面膜 5片装","qty":5},{"name":"小鹿牛皮纸袋 大","qty":1}]}}
