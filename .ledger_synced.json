@@ -1384,5 +1384,26 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-21T08:08:23Z"
+  },
+  "mxwzttsu5vkk0": {
+    "fp": "a0edf6ccb0ca2fd2",
+    "sheet": "深圳细胞",
+    "row": 171,
+    "rows": 2,
+    "items": [
+      {
+        "name": "面膜 5片装",
+        "qty": 5,
+        "stock": 51
+      },
+      {
+        "name": "小鹿牛皮纸袋 大",
+        "qty": 1,
+        "stock": 320
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-21T08:08:59Z"
   }
 }
