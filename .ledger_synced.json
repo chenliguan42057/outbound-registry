@@ -1342,5 +1342,21 @@
     "typeText": "调拨出",
     "colorKey": "gray",
     "at": "2026-12-18T14:24:00Z"
+  },
+  "mxwzqse5cyyg1": {
+    "fp": "af971010dee8e825",
+    "sheet": "深圳细胞",
+    "row": 167,
+    "rows": 1,
+    "items": [
+      {
+        "name": "精粹霜 50g",
+        "qty": 2,
+        "stock": 146
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-21T08:06:39Z"
   }
 }
