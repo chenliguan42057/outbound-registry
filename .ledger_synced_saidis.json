@@ -2146,5 +2146,26 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-24T06:51:14Z"
+  },
+  "my17e4djy2ipr": {
+    "fp": "37a0095fbb6c6b3a",
+    "sheet": "赛迪斯",
+    "row": 282,
+    "rows": 2,
+    "items": [
+      {
+        "name": "精华液 5支装",
+        "qty": 30,
+        "stock": 681
+      },
+      {
+        "name": "小鹿牛皮纸袋 大",
+        "qty": 1,
+        "stock": 184
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-24T06:51:50Z"
   }
 }
