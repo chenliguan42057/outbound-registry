@@ -1,0 +1,1 @@
+{"type":"recognize-confirm","warehouse":"saidis","kind":"out","stage":"confirmed","confirmedAt":"","_ts":1798095263645,"order":{"id":"my17devcemfbk","type":"out","time":"2026-12-24T14:50","picker":"JY202612230009","applicant":"杭州正善美生物科技有限公司","dept":"杭州正善美生物科技有限公司","purpose":"客户销售","entity":"赛迪斯法人","note":"自动识别","items":[{"name":"精华液 20支装","qty":2},{"name":"小鹿牛皮纸袋 小","qty":1}]}}
