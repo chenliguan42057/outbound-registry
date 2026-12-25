@@ -1513,5 +1513,21 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-25T09:57:12Z"
+  },
+  "my2tmof3tsrpm": {
+    "fp": "59f1f714d80e0647",
+    "sheet": "深圳细胞",
+    "row": 188,
+    "rows": 1,
+    "items": [
+      {
+        "name": "小鹿牛皮纸袋 大",
+        "qty": 3,
+        "stock": 317
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-25T10:02:06Z"
   }
 }
