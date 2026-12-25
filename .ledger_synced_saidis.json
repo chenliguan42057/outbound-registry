@@ -2376,5 +2376,26 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-25T06:59:19Z"
+  },
+  "my2qassrmeudh": {
+    "fp": "256ff7771dec3f40",
+    "sheet": "赛迪斯",
+    "row": 306,
+    "rows": 2,
+    "items": [
+      {
+        "name": "定制化妆包",
+        "qty": 3,
+        "stock": 331
+      },
+      {
+        "name": "精华液 5支装",
+        "qty": 3,
+        "stock": 673
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-25T08:28:57Z"
   }
 }
