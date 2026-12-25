@@ -2278,5 +2278,31 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-25T04:42:59Z"
+  },
+  "my2iaa8iwhvsz": {
+    "fp": "b030e0429910dc6a",
+    "sheet": "赛迪斯",
+    "row": 293,
+    "rows": 3,
+    "items": [
+      {
+        "name": "精华液 5支装",
+        "qty": 5,
+        "stock": 676
+      },
+      {
+        "name": "面膜 5片装",
+        "qty": 5,
+        "stock": 363
+      },
+      {
+        "name": "小号拎袋",
+        "qty": 5,
+        "stock": 29
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-25T04:44:32Z"
   }
 }
