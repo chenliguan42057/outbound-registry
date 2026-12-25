@@ -1,0 +1,1 @@
+{"type":"recognize-confirm","warehouse":"saidis","kind":"out","stage":"confirmed","confirmedAt":"","_ts":1798187319374,"order":{"id":"my2qassrmeudh","type":"out","time":"2026-12-25T16:28","picker":"JY202612250019","applicant":"华大智造","dept":"华大智造","purpose":"客户销售","entity":"赛迪斯法人","note":"自动识别","items":[{"name":"定制化妆包","qty":3},{"name":"精华液 5支装","qty":3}]}}
