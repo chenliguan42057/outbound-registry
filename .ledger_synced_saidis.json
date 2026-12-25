@@ -2183,5 +2183,21 @@
     "typeText": "出库",
     "colorKey": "cycle",
     "at": "2026-12-24T07:21:06Z"
+  },
+  "my2i084cyrrz1": {
+    "fp": "9482134b037ea21e",
+    "sheet": "赛迪斯",
+    "row": 285,
+    "rows": 1,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 22,
+        "stock": 292
+      }
+    ],
+    "typeText": "⬇ 入库",
+    "colorKey": "in",
+    "at": "2026-12-25T04:36:42Z"
   }
 }
