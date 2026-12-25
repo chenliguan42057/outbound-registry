@@ -2201,7 +2201,7 @@
     "at": "2026-12-25T04:36:42Z"
   },
   "my2i1iuhdlhfc": {
-    "fp": "fe5c99336f7f17b8",
+    "fp": "5d1789b5ca0bb44a",
     "sheet": "赛迪斯",
     "row": 286,
     "rows": 1,
@@ -2209,11 +2209,27 @@
       {
         "name": "精华液 20支装",
         "qty": 14,
-        "stock": 314
+        "stock": 300
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T04:38:12Z"
+    "at": "2026-12-25T04:37:45Z"
+  },
+  "my2i2do6q5e34": {
+    "fp": "b18a540e02ad05a8",
+    "sheet": "赛迪斯",
+    "row": 287,
+    "rows": 1,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 2,
+        "stock": 300
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-25T04:38:37Z"
   }
 }
