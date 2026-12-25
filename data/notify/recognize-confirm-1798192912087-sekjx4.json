@@ -1,0 +1,1 @@
+{"type":"recognize-confirm","warehouse":"shenzhen","kind":"out","stage":"confirmed","confirmedAt":"","_ts":1798192912087,"order":{"id":"my2tmof3tsrpm","type":"out","time":"2026-12-25T18:01","picker":"JY202612250022","applicant":"华大智造","dept":"华大智造","purpose":"客户销售","entity":"深圳细胞法人","note":"自动识别","items":[{"name":"小鹿牛皮纸袋 大","qty":3}]}}
