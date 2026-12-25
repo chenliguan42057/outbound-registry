@@ -2347,7 +2347,7 @@
     "at": "2026-12-25T04:46:02Z"
   },
   "my2ihg99yb3di": {
-    "fp": "25652416633ead2d",
+    "fp": "1f7fd6cb7ffca1e3",
     "sheet": "赛迪斯",
     "row": 302,
     "rows": 4,
@@ -2355,26 +2355,26 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 1,
-        "stock": 183
+        "stock": 184
       },
       {
         "name": "洁面慕斯 150ml",
         "qty": 4,
-        "stock": 319
+        "stock": 323
       },
       {
         "name": "精粹水 120ml",
         "qty": 2,
-        "stock": 155
+        "stock": 157
       },
       {
         "name": "精粹乳 80ml",
         "qty": 2,
-        "stock": 195
+        "stock": 197
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T04:50:07Z"
+    "at": "2026-12-25T04:50:27Z"
   }
 }
