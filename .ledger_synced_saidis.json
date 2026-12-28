@@ -2500,5 +2500,21 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-28T03:20:47Z"
+  },
+  "my6wnxctciou3": {
+    "fp": "13bb1eb1bb99d223",
+    "sheet": "赛迪斯",
+    "row": 322,
+    "rows": 1,
+    "items": [
+      {
+        "name": "洁面慕斯 150ml",
+        "qty": 5,
+        "stock": 312
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-28T06:38:10Z"
   }
 }
