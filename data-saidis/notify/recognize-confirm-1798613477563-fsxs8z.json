@@ -1,0 +1,1 @@
+{"type":"recognize-confirm","warehouse":"saidis","kind":"out","stage":"confirmed","confirmedAt":"","_ts":1798613477563,"order":{"id":"my9s0ujy0rcpo","type":"out","time":"2026-12-30T14:51","picker":"JY202612300003","applicant":"路军","dept":"路军","purpose":"客户销售","entity":"赛迪斯法人","note":"自动识别","items":[{"name":"精华液 20支装","qty":10},{"name":"小号拎袋","qty":5},{"name":"中号拎袋","qty":5}]}}
