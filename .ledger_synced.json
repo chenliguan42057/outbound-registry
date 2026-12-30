@@ -37,7 +37,7 @@
     "at": "2026-12-25T15:11:30Z"
   },
   "mwn8m887rwjjg": {
-    "fp": "6204cd60f2e2edf4",
+    "fp": "935754cbe8177a31",
     "sheet": "深圳细胞",
     "row": 5,
     "rows": 3,
@@ -55,12 +55,12 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 6,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:11:31Z"
+    "at": "2026-12-30T09:53:11Z"
   },
   "mwrekem6qad2e": {
     "fp": "0b0f08cd74e5f4fa",
@@ -177,7 +177,7 @@
     "at": "2026-12-25T15:11:33Z"
   },
   "mwue592buo2yp": {
-    "fp": "ee2016f2c1d4fce1",
+    "fp": "b5b14b432e337933",
     "sheet": "深圳细胞",
     "row": 22,
     "rows": 3,
@@ -190,7 +190,7 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 2,
-        "stock": 318
+        "stock": 315
       },
       {
         "name": "小鹿牛皮纸袋 小",
@@ -200,10 +200,10 @@
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:11:35Z"
+    "at": "2026-12-30T09:53:12Z"
   },
   "mwue6ow5j8xl5": {
-    "fp": "3ea1aec94b9981ef",
+    "fp": "326ecacc1ef872eb",
     "sheet": "深圳细胞",
     "row": 25,
     "rows": 4,
@@ -226,12 +226,12 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 1,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:11:36Z"
+    "at": "2026-12-30T09:53:13Z"
   },
   "mwvj4ir02s8b3": {
     "fp": "c3abf2283ef2f2bb",
@@ -255,7 +255,7 @@
     "at": "2026-12-21T09:44:15Z"
   },
   "mwx89t8hligp9": {
-    "fp": "836e21458b7d7a2c",
+    "fp": "1bc9c9c056628556",
     "sheet": "深圳细胞",
     "row": 31,
     "rows": 2,
@@ -268,15 +268,15 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 1,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:11:37Z"
+    "at": "2026-12-30T09:53:14Z"
   },
   "mwxd2bti4q6nn": {
-    "fp": "68223917fa3b39ac",
+    "fp": "8964f4419b9b9b4d",
     "sheet": "深圳细胞",
     "row": 33,
     "rows": 8,
@@ -319,12 +319,12 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 3,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:11:38Z"
+    "at": "2026-12-30T09:53:15Z"
   },
   "mx1nf843t6ti6": {
     "fp": "72f27aa1ab4576e7",
@@ -348,7 +348,7 @@
     "at": "2026-12-25T15:11:40Z"
   },
   "mx1nizqw6rjug": {
-    "fp": "10cab4854ab4d415",
+    "fp": "c75b8a79455905f2",
     "sheet": "深圳细胞",
     "row": 43,
     "rows": 3,
@@ -361,7 +361,7 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 1,
-        "stock": 318
+        "stock": 315
       },
       {
         "name": "面膜 1片装",
@@ -371,7 +371,7 @@
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:11:41Z"
+    "at": "2026-12-30T09:53:16Z"
   },
   "mx1o4uz0t6i58": {
     "fp": "30a20bc3922659d7",
@@ -416,7 +416,7 @@
     "at": "2026-12-25T15:11:44Z"
   },
   "mx1o988x5o61q": {
-    "fp": "dd949d7808e1acd6",
+    "fp": "b4ccf351bc37df1f",
     "sheet": "深圳细胞",
     "row": 50,
     "rows": 3,
@@ -434,12 +434,12 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 2,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:11:45Z"
+    "at": "2026-12-30T09:53:17Z"
   },
   "mx2w8xnfjp4q7": {
     "fp": "e966c2e3594bf95e",
@@ -665,7 +665,7 @@
     "at": "2026-12-25T15:11:51Z"
   },
   "mx8t4tfn5y3nz": {
-    "fp": "9c71a7cef0a37c83",
+    "fp": "6a49f3eeb7ffe423",
     "sheet": "深圳细胞",
     "row": 82,
     "rows": 3,
@@ -683,15 +683,15 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 4,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:11:52Z"
+    "at": "2026-12-30T09:53:18Z"
   },
   "mx8y5bcylvdtv": {
-    "fp": "125ccea680739674",
+    "fp": "c8206ebf58991afc",
     "sheet": "深圳细胞",
     "row": 85,
     "rows": 4,
@@ -714,12 +714,12 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 2,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:11:53Z"
+    "at": "2026-12-30T09:53:19Z"
   },
   "mxecdw0g7wgi0": {
     "fp": "65d754cefbca3895",
@@ -885,7 +885,7 @@
     "at": "2026-12-25T15:12:00Z"
   },
   "mxilmxnr182g9": {
-    "fp": "818ce855d7696b14",
+    "fp": "d25899b43ae79314",
     "sheet": "深圳细胞",
     "row": 104,
     "rows": 3,
@@ -903,12 +903,12 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 2,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:12:02Z"
+    "at": "2026-12-30T09:53:20Z"
   },
   "mxit1wr7lftrr": {
     "fp": "de6a8669ab1c82a6",
@@ -1045,7 +1045,7 @@
     "at": "2026-12-21T09:44:40Z"
   },
   "mxoih88ulmddo": {
-    "fp": "a9b5482cbadcce41",
+    "fp": "61fb2eea0af0847a",
     "sheet": "深圳细胞",
     "row": 125,
     "rows": 5,
@@ -1073,12 +1073,12 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 1,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:12:07Z"
+    "at": "2026-12-30T09:53:21Z"
   },
   "mxppzf7wh2q0s": {
     "fp": "13989daafb76b6d1",
@@ -1386,7 +1386,7 @@
     "at": "2026-12-25T15:12:15Z"
   },
   "mxwzttsu5vkk0": {
-    "fp": "6f373495ad2fd6f0",
+    "fp": "bd7aad031230eee8",
     "sheet": "深圳细胞",
     "row": 171,
     "rows": 2,
@@ -1399,12 +1399,12 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 1,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:12:16Z"
+    "at": "2026-12-30T09:53:23Z"
   },
   "my17gg6kz9lem": {
     "fp": "c38de48928566d7c",
@@ -1459,7 +1459,7 @@
     "at": "2026-12-25T15:12:19Z"
   },
   "my2tgfm3com3w": {
-    "fp": "7b12338ca23e259a",
+    "fp": "487b314ae2950edf",
     "sheet": "深圳细胞",
     "row": 179,
     "rows": 9,
@@ -1507,15 +1507,15 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 2,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T15:12:20Z"
+    "at": "2026-12-30T09:53:24Z"
   },
   "my2tmof3tsrpm": {
-    "fp": "c26fde195c3a7ccd",
+    "fp": "be98beb346d3b665",
     "sheet": "深圳细胞",
     "row": 188,
     "rows": 1,
@@ -1523,12 +1523,12 @@
       {
         "name": "小鹿牛皮纸袋 大",
         "qty": 3,
-        "stock": 318
+        "stock": 315
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-25T10:02:26Z"
+    "at": "2026-12-30T09:53:25Z"
   },
   "my9whj6ynl6mm": {
     "fp": "8b929bb6eab2ecc8",
