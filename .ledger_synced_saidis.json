@@ -2609,5 +2609,31 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-29T04:58:40Z"
+  },
+  "my9s0e0g78qf2": {
+    "fp": "b31d0a1f508f5246",
+    "sheet": "赛迪斯",
+    "row": 335,
+    "rows": 3,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 30,
+        "stock": 222
+      },
+      {
+        "name": "小号拎袋",
+        "qty": 15,
+        "stock": 7
+      },
+      {
+        "name": "中号拎袋",
+        "qty": 15,
+        "stock": 457
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-30T06:51:09Z"
   }
 }
