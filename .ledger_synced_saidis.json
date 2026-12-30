@@ -2611,7 +2611,7 @@
     "at": "2026-12-29T04:58:40Z"
   },
   "my9s0e0g78qf2": {
-    "fp": "b31d0a1f508f5246",
+    "fp": "c10bf9181d44939c",
     "sheet": "赛迪斯",
     "row": 335,
     "rows": 3,
@@ -2619,22 +2619,22 @@
       {
         "name": "精华液 20支装",
         "qty": 30,
-        "stock": 222
+        "stock": 252
       },
       {
         "name": "小号拎袋",
         "qty": 15,
-        "stock": 7
+        "stock": 22
       },
       {
         "name": "中号拎袋",
         "qty": 15,
-        "stock": 457
+        "stock": 472
       }
     ],
     "typeText": "出库(识别)",
     "colorKey": "cycle",
-    "at": "2026-12-30T06:51:09Z"
+    "at": "2026-12-30T06:51:31Z"
   },
   "my9s0ujy0rcpo": {
     "fp": "516e821711e43a34",
@@ -2661,5 +2661,21 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-30T06:51:53Z"
+  },
+  "my9s1r4s7g2mh": {
+    "fp": "1507ee4d2afe91f3",
+    "sheet": "赛迪斯",
+    "row": 341,
+    "rows": 1,
+    "items": [
+      {
+        "name": "精华液 20支装",
+        "qty": 1,
+        "stock": 222
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-30T06:52:32Z"
   }
 }
