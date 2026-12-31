@@ -1,0 +1,1 @@
+{"type":"recognize-confirm","warehouse":"shenzhen","kind":"out","stage":"confirmed","confirmedAt":"","_ts":1798709442616,"order":{"id":"mybd5qmmdiigs","type":"out","time":"2026-12-31T17:30","picker":"JY202612310006","applicant":"彭欢欢13637400416","dept":"彭欢欢13637400416","purpose":"客户销售","entity":"深圳细胞法人","note":"自动识别","items":[{"name":"小号拎袋","qty":10}]}}
