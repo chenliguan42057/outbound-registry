@@ -1545,5 +1545,26 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-30T08:56:29Z"
+  },
+  "myb9e97b9iwzz": {
+    "fp": "b28e09efb16b0284",
+    "sheet": "深圳细胞",
+    "row": 190,
+    "rows": 2,
+    "items": [
+      {
+        "name": "小号拎袋",
+        "qty": 40,
+        "stock": 170
+      },
+      {
+        "name": "中号拎袋",
+        "qty": 60,
+        "stock": 80
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-31T07:45:36Z"
   }
 }
