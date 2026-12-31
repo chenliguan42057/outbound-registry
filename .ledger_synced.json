@@ -1566,5 +1566,21 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-31T07:45:59Z"
+  },
+  "mybd4n2o1fxmw": {
+    "fp": "f76c60b84cb4d99d",
+    "sheet": "深圳细胞",
+    "row": 192,
+    "rows": 1,
+    "items": [
+      {
+        "name": "面膜 5片装",
+        "qty": 2,
+        "stock": 43
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-31T09:30:03Z"
   }
 }
