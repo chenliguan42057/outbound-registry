@@ -2868,5 +2868,26 @@
     "typeText": "出库(识别)",
     "colorKey": "cycle",
     "at": "2026-12-30T09:55:08Z"
+  },
+  "mybd3jc1b67wa": {
+    "fp": "5bba02a99a397701",
+    "sheet": "赛迪斯",
+    "row": 367,
+    "rows": 2,
+    "items": [
+      {
+        "name": "精华液 30支装",
+        "qty": 1,
+        "stock": 1
+      },
+      {
+        "name": "2盒装光栅手提袋",
+        "qty": 1,
+        "stock": 19
+      }
+    ],
+    "typeText": "出库(识别)",
+    "colorKey": "cycle",
+    "at": "2026-12-31T09:29:16Z"
   }
 }
