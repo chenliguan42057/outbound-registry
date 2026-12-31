@@ -1,0 +1,1 @@
+{"type":"recognize-confirm","warehouse":"shenzhen","kind":"out","stage":"confirmed","confirmedAt":"","_ts":1798703121061,"order":{"id":"myb9e97b9iwzz","type":"out","time":"2026-12-31T15:45","picker":"JY202612310003","applicant":"零售客户","dept":"零售客户","purpose":"客户销售","entity":"深圳细胞法人","note":"自动识别","items":[{"name":"小号拎袋","qty":40},{"name":"中号拎袋","qty":60}]}}
